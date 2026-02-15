@@ -1,0 +1,7 @@
+{
+  "name": "Chest X-ray AI Analyzer",
+  "description": "An AI-powered radiology assistant that identifies abnormalities in chest X-ray images using the Gemini Vision API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
